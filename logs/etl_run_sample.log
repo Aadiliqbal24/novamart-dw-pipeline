@@ -1,0 +1,66 @@
+2026-12-28 14:04:45,728 | INFO    | Pipeline | ETL run started
+2026-12-28 14:04:45,873 | INFO    | DateETL | Rows extracted: 1
+2026-12-28 14:04:45,995 | INFO    | DateETL | Rows cleaned: 0 | Rows loaded: 730 | Errors: 0 | Runtime: 0.26s
+2026-12-28 14:04:46,005 | INFO    | CustomerETL | Rows extracted: 258
+2026-12-28 14:04:46,006 | INFO    | CustomerETL | NULL emails imputed: 20
+2026-12-28 14:04:46,007 | INFO    | CustomerETL | Duplicate customers merged: 8
+2026-12-28 14:04:46,183 | INFO    | CustomerETL | SCD result: 250 new, 0 changed, 0 unchanged
+2026-12-28 14:04:46,183 | INFO    | CustomerETL | Rows cleaned: 51 | Rows loaded: 250 | Errors: 0 | Runtime: 0.19s
+2026-12-28 14:04:46,190 | INFO    | ProductETL | Rows extracted: 80
+2026-12-28 14:04:46,200 | INFO    | ProductETL | Rows cleaned: 8 | Rows loaded: 80 | Errors: 0 | Runtime: 0.02s
+2026-12-28 14:04:46,204 | INFO    | StoreETL | Rows extracted: 12
+2026-12-28 14:04:46,211 | INFO    | StoreETL | Rows cleaned: 0 | Rows loaded: 12 | Errors: 0 | Runtime: 0.01s
+2026-12-28 14:04:46,247 | INFO    | SalesETL | Rows extracted: 2432
+2026-12-28 14:04:46,270 | WARNING | SalesETL | order_item_id 68: discount -13.77 changed to 0.00
+2026-12-28 14:04:46,271 | WARNING | SalesETL | order_item_id 118: discount -10.71 changed to 0.00
+2026-12-28 14:04:46,271 | WARNING | SalesETL | order_item_id 147: discount -13.08 changed to 0.00
+2026-12-28 14:04:46,272 | WARNING | SalesETL | order_item_id 202: discount -24.09 changed to 0.00
+2026-12-28 14:04:46,273 | WARNING | SalesETL | order_item_id 205: discount -2.08 changed to 0.00
+2026-12-28 14:04:46,273 | WARNING | SalesETL | order_item_id 218: discount -5.09 changed to 0.00
+2026-12-28 14:04:46,274 | WARNING | SalesETL | order_item_id 345: discount -16.29 changed to 0.00
+2026-12-28 14:04:46,275 | WARNING | SalesETL | order_item_id 401: discount -11.93 changed to 0.00
+2026-12-28 14:04:46,276 | WARNING | SalesETL | order_item_id 448: discount -12.34 changed to 0.00
+2026-12-28 14:04:46,276 | WARNING | SalesETL | order_item_id 452: discount -14.81 changed to 0.00
+2026-12-28 14:04:46,276 | WARNING | SalesETL | order_item_id 455: discount -17.32 changed to 0.00
+2026-12-28 14:04:46,277 | WARNING | SalesETL | order_item_id 472: discount -6.48 changed to 0.00
+2026-12-28 14:04:46,277 | WARNING | SalesETL | order_item_id 485: discount -5.10 changed to 0.00
+2026-12-28 14:04:46,278 | WARNING | SalesETL | order_item_id 617: discount -5.44 changed to 0.00
+2026-12-28 14:04:46,279 | WARNING | SalesETL | order_item_id 724: discount -19.25 changed to 0.00
+2026-12-28 14:04:46,279 | WARNING | SalesETL | order_item_id 767: discount -22.18 changed to 0.00
+2026-12-28 14:04:46,280 | WARNING | SalesETL | order_item_id 776: discount -22.15 changed to 0.00
+2026-12-28 14:04:46,280 | WARNING | SalesETL | order_item_id 795: discount -1.50 changed to 0.00
+2026-12-28 14:04:46,281 | WARNING | SalesETL | order_item_id 869: discount -1.07 changed to 0.00
+2026-12-28 14:04:46,281 | WARNING | SalesETL | order_item_id 900: discount -7.98 changed to 0.00
+2026-12-28 14:04:46,282 | WARNING | SalesETL | order_item_id 986: discount -6.73 changed to 0.00
+2026-12-28 14:04:46,283 | WARNING | SalesETL | order_item_id 1020: discount -1.42 changed to 0.00
+2026-12-28 14:04:46,285 | WARNING | SalesETL | order_item_id 1088: discount -12.88 changed to 0.00
+2026-12-28 14:04:46,285 | WARNING | SalesETL | order_item_id 1093: discount -17.79 changed to 0.00
+2026-12-28 14:04:46,286 | WARNING | SalesETL | order_item_id 1117: discount -5.00 changed to 0.00
+2026-12-28 14:04:46,286 | WARNING | SalesETL | order_item_id 1131: discount -1.23 changed to 0.00
+2026-12-28 14:04:46,287 | WARNING | SalesETL | order_item_id 1205: discount -24.38 changed to 0.00
+2026-12-28 14:04:46,289 | WARNING | SalesETL | order_item_id 1367: discount -17.51 changed to 0.00
+2026-12-28 14:04:46,290 | WARNING | SalesETL | order_item_id 1442: discount -17.60 changed to 0.00
+2026-12-28 14:04:46,290 | WARNING | SalesETL | order_item_id 1452: discount -17.94 changed to 0.00
+2026-12-28 14:04:46,291 | WARNING | SalesETL | order_item_id 1515: discount -8.97 changed to 0.00
+2026-12-28 14:04:46,291 | WARNING | SalesETL | order_item_id 1567: discount -16.98 changed to 0.00
+2026-12-28 14:04:46,292 | WARNING | SalesETL | order_item_id 1626: discount -22.79 changed to 0.00
+2026-12-28 14:04:46,293 | WARNING | SalesETL | order_item_id 1650: discount -5.10 changed to 0.00
+2026-12-28 14:04:46,294 | WARNING | SalesETL | order_item_id 1731: discount -11.27 changed to 0.00
+2026-12-28 14:04:46,294 | WARNING | SalesETL | order_item_id 1765: discount -18.74 changed to 0.00
+2026-12-28 14:04:46,295 | WARNING | SalesETL | order_item_id 1768: discount -7.91 changed to 0.00
+2026-12-28 14:04:46,295 | WARNING | SalesETL | order_item_id 1776: discount -21.96 changed to 0.00
+2026-12-28 14:04:46,295 | WARNING | SalesETL | order_item_id 1808: discount -17.35 changed to 0.00
+2026-12-28 14:04:46,296 | WARNING | SalesETL | order_item_id 1855: discount -20.78 changed to 0.00
+2026-12-28 14:04:46,296 | WARNING | SalesETL | order_item_id 1888: discount -7.61 changed to 0.00
+2026-12-28 14:04:46,297 | WARNING | SalesETL | order_item_id 1951: discount -10.43 changed to 0.00
+2026-12-28 14:04:46,298 | WARNING | SalesETL | order_item_id 2022: discount -12.37 changed to 0.00
+2026-12-28 14:04:46,298 | WARNING | SalesETL | order_item_id 2057: discount -15.93 changed to 0.00
+2026-12-28 14:04:46,299 | WARNING | SalesETL | order_item_id 2081: discount -21.46 changed to 0.00
+2026-12-28 14:04:46,300 | WARNING | SalesETL | order_item_id 2125: discount -1.02 changed to 0.00
+2026-12-28 14:04:46,300 | WARNING | SalesETL | order_item_id 2170: discount -9.45 changed to 0.00
+2026-12-28 14:04:46,300 | WARNING | SalesETL | order_item_id 2175: discount -6.28 changed to 0.00
+2026-12-28 14:04:46,301 | WARNING | SalesETL | order_item_id 2255: discount -5.89 changed to 0.00
+2026-12-28 14:04:46,303 | INFO    | SalesETL | Negative discounts fixed: 49
+2026-12-28 14:04:46,458 | INFO    | SalesETL | Rows cleaned: 49 | Rows loaded: 2432 | Errors: 0 | Runtime: 0.25s
+2026-12-28 14:04:46,459 | INFO    | Pipeline | Totals: extracted=2783 cleaned=108 loaded=3504 errors=0
+2026-12-28 14:04:46,459 | INFO    | Pipeline | ETL run SUCCEEDED in 0.73s
